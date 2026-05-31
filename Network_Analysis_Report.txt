@@ -1,0 +1,80 @@
+=====================================
+NETWORK TRAFFIC ANALYSIS REPORT
+=====================================
+Date: 30 May 2026
+Analyst: [Urvashi]
+Tool Used: Wireshark
+Severity: Medium
+
+=====================================
+1. OBJECTIVE
+=====================================
+Capture and analyze network traffic 
+to identify suspicious activity and 
+understand normal vs abnormal traffic 
+patterns.
+
+=====================================
+2. ENVIRONMENT
+=====================================
+- Analyzer Machine: Kali Linux
+- Target Machine: Windows 10
+- Tool: Wireshark
+- Network: VMware NAT Network
+
+=====================================
+3. TRAFFIC CAPTURED
+=====================================
+- DNS Traffic: Domain name lookups
+- HTTP Traffic: Web browsing activity
+- ICMP Traffic: Ping requests
+- TCP Traffic: Connection attempts
+
+=====================================
+4. FINDINGS
+=====================================
+DNS Traffic:
+- Captured domain lookups for
+  google.com, youtube.com, github.com
+- Normal DNS behavior observed
+
+HTTP Traffic:
+- Web browsing activity detected
+- Clear text data visible in packets
+- No HTTPS encryption on some traffic
+
+ICMP Traffic:
+- Ping requests captured
+- Source: 192.168.15.1 (Windows 10)
+- Destination: 192.168.15.128 (Kali)
+
+=====================================
+5. SUSPICIOUS FINDINGS
+=====================================
+- Unencrypted HTTP traffic detected
+- Clear text credentials could be 
+  captured on unsecured networks
+- DNS queries reveal browsing history
+
+=====================================
+6. RECOMMENDATIONS
+=====================================
+1. Always use HTTPS websites
+2. Use VPN on public networks
+3. Encrypt all network traffic
+4. Monitor DNS queries regularly
+5. Implement network monitoring tools
+6. Use IDS/IPS solutions
+
+=====================================
+7. CONCLUSION
+=====================================
+Network traffic analysis revealed both
+normal and potentially suspicious 
+traffic patterns. Regular monitoring
+of network traffic is essential for
+SOC analysts to detect threats early.
+
+=====================================
+END OF REPORT
+=====================================
